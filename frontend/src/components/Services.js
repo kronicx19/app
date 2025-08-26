@@ -43,7 +43,7 @@ const Services = () => {
       features: ["Copy Number Analysis", "Gene Deletions/Duplications", "Syndrome Screening"]
     },
     {
-      icon: <ChromeIcon className="w-8 h-8" />,
+      icon: <Chrome className="w-8 h-8" />,
       title: "Chromosomal Microarray Analysis (CMA)",
       description: "Identifies chromosomal abnormalities and genetic imbalances at high resolution.",
       features: ["Chromosome Analysis", "Imbalance Detection", "Syndrome Diagnosis"]
