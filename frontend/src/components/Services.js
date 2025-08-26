@@ -1,5 +1,5 @@
 import React from "react";
-import { Heart, Pill2, Utensils, Dumbbell, Microscope, FlaskConical, ChromeIcon, Bacteria, Baby, Dna } from "lucide-react";
+import { Heart, Pill, Utensils, Dumbbell, Microscope, FlaskConical, Chrome, Bacteria, Baby, Dna } from "lucide-react";
 
 const Services = () => {
   const preventiveServices = [
