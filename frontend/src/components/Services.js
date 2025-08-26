@@ -10,7 +10,7 @@ const Services = () => {
       features: ["Microbiome Analysis", "Digestive Health Insights", "Personalized Recommendations"]
     },
     {
-      icon: <Pill2 className="w-8 h-8" />,
+      icon: <Pill className="w-8 h-8" />,
       title: "MediGenics",
       description: "Analyzes how genes affect medication responses to optimize treatment plans and reduce adverse drug reactions.",
       features: ["Drug Response Analysis", "Dosage Optimization", "Safety Profiling"]
