@@ -49,7 +49,7 @@ const Services = () => {
       features: ["Chromosome Analysis", "Imbalance Detection", "Syndrome Diagnosis"]
     },
     {
-      icon: <Bacteria className="w-8 h-8" />,
+      icon: <Bug className="w-8 h-8" />,
       title: "Microbial Innovation and Discovery (MIND)",
       description: "Focuses on microbial genomics research and pathogen identification for clinical applications.",
       features: ["Pathogen ID", "Antibiotic Resistance", "Microbiome Research"]
